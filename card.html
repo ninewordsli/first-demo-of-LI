@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>九言 · 个人开发者</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: #faf8f5; color: #2c2c2c; line-height: 1.6;
+    min-height: 100vh; display: flex; justify-content: center;
+  }
+  .page {
+    width: 100%; max-width: 480px; padding: 40px 24px 32px;
+    display: flex; flex-direction: column; gap: 36px;
+  }
+
+  /* ---- Hero ---- */
+  .hero { text-align: center; }
+  .avatar {
+    width: 88px; height: 88px; border-radius: 50%; object-fit: cover;
+    border: 2px solid #e8e3dc; margin-bottom: 16px;
+    background: #e8e3dc; /* placeholder bg */
+  }
+  .hero h1 { font-size: 26px; font-weight: 700; letter-spacing: 0.5px; }
+  .hero .tagline {
+    margin-top: 6px; font-size: 15px; color: #6b6358; font-weight: 400;
+  }
+  .hero .audience {
+    margin-top: 10px; font-size: 13px; color: #99958e;
+    display: flex; align-items: center; justify-content: center; gap: 6px;
+  }
+  .hero .audience::before { content: "🎯"; font-size: 13px; }
+
+  /* ---- CTA ---- */
+  .cta-btn {
+    display: inline-block; margin-top: 18px; padding: 12px 36px;
+    background: #2c2c2c; color: #fff; text-decoration: none; border-radius: 8px;
+    font-size: 15px; font-weight: 600; letter-spacing: 0.5px;
+    transition: background 0.2s, transform 0.15s;
+  }
+  .cta-btn:hover { background: #444; }
+  .cta-btn:active { transform: scale(0.97); }
+
+  /* ---- Section ---- */
+  .section-title {
+    font-size: 13px; font-weight: 600; color: #b0a99f; text-transform: uppercase;
+    letter-spacing: 1px; margin-bottom: 12px;
+  }
+
+  /* ---- Credibility ---- */
+  .cred-grid { display: flex; flex-direction: column; gap: 10px; }
+  .cred-card {
+    background: #fff; border: 1px solid #ece8e2; border-radius: 10px;
+    padding: 16px 18px; display: flex; align-items: center; gap: 12px;
+  }
+  .cred-icon { font-size: 22px; flex-shrink: 0; }
+  .cred-body .cred-label { font-size: 13px; color: #99958e; }
+  .cred-body .cred-value { font-size: 15px; font-weight: 600; }
+
+  /* ---- Services ---- */
+  .service-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .service-tag {
+    display: inline-flex; align-items: center; gap: 5px;
+    padding: 8px 16px; background: #fff; border: 1px solid #ece8e2;
+    border-radius: 20px; font-size: 14px; font-weight: 500;
+    transition: border-color 0.2s;
+  }
+  .service-tag:hover { border-color: #c5beb4; }
+
+  /* ---- Contact ---- */
+  .contact-row { display: flex; flex-wrap: wrap; gap: 14px; }
+  .contact-item {
+    display: inline-flex; align-items: center; gap: 6px;
+    color: #6b6358; text-decoration: none; font-size: 14px;
+    transition: color 0.2s;
+  }
+  .contact-item:hover { color: #2c2c2c; }
+
+  /* ---- Footer ---- */
+  .footer {
+    text-align: center; font-size: 12px; color: #c5beb4;
+    border-top: 1px solid #ece8e2; padding-top: 20px; margin-top: 4px;
+  }
+</style>
+</head>
+<body>
+
+<div class="page">
+
+  <!-- ====== Hero ====== -->
+  <section class="hero">
+    <!-- 替换 src 为你的头像 URL -->
+    <img class="avatar" src="https://placehold.co/176x176/e8e3dc/99958e?text=%E4%B9%9D%E8%A8%80" alt="九言头像">
+    <h1>九言</h1>
+    <p class="tagline">个人开发者</p>
+    <p class="audience">服务酒店商家 · 数字化经营 · 降本增效</p>
+    <a class="cta-btn" href="#">📩 联系合作</a>
+  </section>
+
+  <!-- ====== 可信证明 ====== -->
+  <section>
+    <div class="section-title">可信证明</div>
+    <div class="cred-grid">
+      <div class="cred-card">
+        <span class="cred-icon">🛠️</span>
+        <div class="cred-body">
+          <div class="cred-label">可信证明 ① · 点击替换</div>
+          <div class="cred-value">项目经验或资质</div>
+        </div>
+      </div>
+      <div class="cred-card">
+        <span class="cred-icon">🏨</span>
+        <div class="cred-body">
+          <div class="cred-label">可信证明 ② · 点击替换</div>
+          <div class="cred-value">项目经验或资质</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== 服务标签 ====== -->
+  <section>
+    <div class="section-title">服务方向</div>
+    <div class="service-row">
+      <span class="service-tag">🖥️ 服务标签 ①</span>
+      <span class="service-tag">📊 服务标签 ②</span>
+      <span class="service-tag">📱 服务标签 ③</span>
+    </div>
+  </section>
+
+  <!-- ====== 联系方式 ====== -->
+  <section>
+    <div class="section-title">联系方式</div>
+    <div class="contact-row">
+      <a class="contact-item" href="mailto:your@email.com">📧 your@email.com</a>
+      <span class="contact-item">📱 你的手机号</span>
+      <a class="contact-item" href="https://github.com/yourid" target="_blank">💻 GitHub</a>
+    </div>
+  </section>
+
+  <!-- ====== 页脚 ====== -->
+  <footer class="footer">
+    © 2026 九言 · 保留所有权利
+  </footer>
+
+</div>
+
+</body>
+</html>
